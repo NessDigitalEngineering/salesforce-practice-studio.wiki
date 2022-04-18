@@ -1,0 +1,1 @@
+Following is the data model for Salesforce Practice Studio.
