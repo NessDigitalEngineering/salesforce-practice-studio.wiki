@@ -1,9 +1,9 @@
-Welcome to the salesforce-practice-studio wiki!
+# Welcome to the salesforce-practice-studio wiki!
 
 Salesforce Practice Studio is a practice management solution for Salesforce consulting partners. Following are some key features of the latest release.
 
 1. Credential Assignment: This allows practice managers to assign credentials to users.
-2. Credential Tracking: Users can see credentials earned by them or others.
-3. Voucher Request: Users can request for exam vouchers for credentials assigned to them.
-4. Credential Sync: User credentials are updated with data from the partner portal on a regular cadence.
-5. Maintenance Exam Alerts: Users receive alerts for any overdue maintenance exams.
+1. Credential Tracking: Users can see credentials earned by them or others.
+1. Voucher Request: Users can request for exam vouchers for credentials assigned to them.
+1. Credential Sync: User credentials are updated with data from the partner portal on a regular cadence.
+1. Maintenance Exam Alerts: Users receive alerts for any overdue maintenance exams.
