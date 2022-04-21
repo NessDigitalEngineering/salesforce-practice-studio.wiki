@@ -1,1 +1,1 @@
-TBD
+This allows practice managers to assign credentials to users.
