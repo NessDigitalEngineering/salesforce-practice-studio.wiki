@@ -1,6 +1,6 @@
-Practice Member - Practice member will be seeing the assigned credentials and completing the exam. 
+Practice Member - Practice member will be viewing their assigned credentials and update the status as they progress through the preparation. 
 
-Practice Manager - Practice Manager will be assigning the credentials to the user and would also be responsible for approving the voucher request. 
+Practice Manager - Practice Manager will have visibility to all the available credentials(Strategic) and assigning the credentials to the Practice Member. They would also be responsible for approving the voucher request. 
 
 Voucher Administrator - Voucher administrator will be assigning the vouchers and maintaining the system.
 
