@@ -9,6 +9,6 @@ Practice managers should be able to assign the credentials to the users based on
 
 
 
+![Credential Assignment](https://user-images.githubusercontent.com/104009274/164802193-f4edc1e5-3e4a-470a-a3c6-c0a60e5a5bae.png)
 
-![Credential Assignment](https://user-images.githubusercontent.com/104009274/164794152-35189f3e-509e-41d8-b5b0-63ae738a17a8.png)
 
