@@ -1,5 +1,5 @@
 # Overview
-This page contains design aspects of the credential assignment.
+This page contains design aspects for the credential assignment feature.
 
 # Assumptions
 TBD
