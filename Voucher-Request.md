@@ -1,0 +1,1 @@
+Practice member should be able to raise the voucher request for the assigned credential. 
