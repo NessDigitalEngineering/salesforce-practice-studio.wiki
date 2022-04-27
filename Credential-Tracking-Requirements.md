@@ -1,1 +1,1 @@
-User should be able to see the credentials assigned to him or earned. User should be able to update the status of the assigned credential to Preparing, Ready or Completed. They should also be able to able to submit the proof of preparation before raising a voucher request.  
+User should be able to see the credentials assigned to him or earned. User should be able to update the status of the assigned credential to Preparing, Ready or Completed. 
