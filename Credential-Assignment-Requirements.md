@@ -1,5 +1,6 @@
 Practice managers should be able to assign the credentials to the users based on the strategic planning. 
-![Cred Assignment](https://user-images.githubusercontent.com/104009274/166121878-39193021-65a3-4f24-8731-097f7933408f.png)
+![Approval Request](https://user-images.githubusercontent.com/104009274/166659386-dfea268e-4f8c-4db6-9385-e2435b5cc31a.png)
+
 
 
 
