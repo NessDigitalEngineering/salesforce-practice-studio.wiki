@@ -1,9 +1,9 @@
 As a practice Manager, when I login to PBO, On my Home screen I should be able to perform the below:
 
-Search for available credentials
-View Recommended credentials
-Search for Active Practice Members to assign credentials
-View Earned credentials for selected Practice Member
+* Search for available credentials
+* View Recommended credentials
+* Search for Active Practice Members to assign credentials
+* View Earned credentials for selected Practice Member
 AC:
 
 * Given I am a practice Manager when I go to my home screen, I should be able to search for Active Practice Members from the Select User Section.
