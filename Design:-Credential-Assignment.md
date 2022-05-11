@@ -12,7 +12,7 @@ This page contains design aspects for the credential assignment feature.
 ## Class UserCredentialService
 Service class containing business logic related to User Credential Object.
 
-### Method getUserCredentials(List(User)): List<User_Credentials__c>
+### Method getUserCredentials(String userId)): List<User_Credentials__c>
 The method retrieves user credentials for the given list of users.
 
 ### Method createUserCredentials(List<User_Credentials__c>): List<Database.SaveResult>
