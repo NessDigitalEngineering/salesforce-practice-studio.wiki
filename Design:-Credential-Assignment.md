@@ -25,7 +25,7 @@ The method updates User Credentials.
 ## LWC userSearch
 Component to search a user with a type-ahead mechanism.
 
-### Class UserSearchController
+### Apex Controller UserSearchController
 Controller class for userSearch component
 
 #### Method getUsers(String name):List(User)
@@ -34,7 +34,7 @@ This method gets users based on input search on UI component
 ## LWC credentialSearch
 Component to search credentials with a type-ahead mechanism.
 
-### Class CredentialSearchController
+### Apex Controller CredentialSearchController
 Controller class to for credentialSearch component.
 
 #### Method getCredentials(String name):List(Credentials)
@@ -43,7 +43,7 @@ This method gets credentials based on UI input.
 ## LWC credentialAssignment
 Component containing userSearch, credentialSearch, and custom markup to display List of Credentials for an Assignee. 
 
-### Class CredentialAssignmentController
+### Apex Controller CredentialAssignmentController
 Controller class for credentialAssignment component
 
 #### Method getUserCredentials(User):List<User_Credentials>
