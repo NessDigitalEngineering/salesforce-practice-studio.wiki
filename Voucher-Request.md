@@ -1,5 +1,6 @@
 Practice member should be able to raise the voucher request for the assigned credential. 
 
-![Voucher Request](https://user-images.githubusercontent.com/104009274/167813339-f24fc20a-4b44-47df-9dac-883164e443f0.png)
+![Voucher Request 1](https://user-images.githubusercontent.com/104009274/168098836-68a9328d-8893-44a0-a9ae-428a79ab35df.png)
+
 
 
