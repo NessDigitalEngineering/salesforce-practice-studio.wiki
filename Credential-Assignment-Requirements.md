@@ -14,7 +14,8 @@ AC:
 * Given I am a Practice Manager I should be able to see Recommended Credentials (based on the Navigator Expertise set by the Practice Member) on the Recommended Credentials Component and accordingly select the same from the Recommended Credentials component.
 * Given I am a Practice Manager I should be able to see Show More on my Earned and Recommended Credentials and clicking on Show More should reflect the list.
 
-![Credassign](https://user-images.githubusercontent.com/104009274/170649879-ebeaa48b-a444-4c9f-978b-f1030a92100d.png)
+![Credassign](https://user-images.githubusercontent.com/104009274/170652721-54a08b4c-ae34-4c16-b7b7-5b2cad5afacc.png)
+
 
 
 
