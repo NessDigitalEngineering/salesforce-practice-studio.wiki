@@ -11,10 +11,11 @@ AC:
 * Given I am a Practice Manager I should be able to search the available Credentials in Select Credentials Section and suggestions should be populated based on the letters typed in a search bar.
 * Given I am a Practice Manager I should also be able to view the Earned Credentials on the Earned Credentials Component.
 * Given I am a Practice Manager my search results should only show those credentials that are not earned by the Practice Member in the past.
-* Given I am a Practice Manager I should be able to see Recommended Credentials (based on the Navigator Expertise set by the Practice Member) on the Recommended Credentials Component and accordingly select the same from the Assign Credential component.
+* Given I am a Practice Manager I should be able to see Recommended Credentials (based on the Navigator Expertise set by the Practice Member) on the Recommended Credentials Component and accordingly select the same from the Recommended Credentials component.
 * Given I am a Practice Manager I should be able to see Show More on my Earned and Recommended Credentials and clicking on Show More should reflect the list.
 
-![Credassign](https://user-images.githubusercontent.com/104009274/167831855-c9d5cca9-2ff2-43bf-882b-ab8d76fc43e9.png)
+![Credassign](https://user-images.githubusercontent.com/104009274/170649879-ebeaa48b-a444-4c9f-978b-f1030a92100d.png)
+
 
 
 
