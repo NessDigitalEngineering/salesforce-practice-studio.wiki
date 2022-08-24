@@ -2,7 +2,11 @@
 This page contains design aspects of the Encryption Service
 
 # High-Level Design
+## Encryption
+![Encryption](https://user-images.githubusercontent.com/102808229/186357513-83085f59-3506-4bca-a688-ce66473c3d02.png)
 
+## Decryption
+![Decryption](https://user-images.githubusercontent.com/102808229/186357667-47abbacb-b2ef-47ed-8fdf-1ffd3d1c80f1.png)
 
 # Low-Level Design
 ## Class EncryptionService
