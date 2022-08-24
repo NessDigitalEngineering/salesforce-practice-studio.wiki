@@ -25,10 +25,10 @@ The constructor calls the getKey method to retrieve the private key, algorithm, 
 #### public static EncryptionService getInstance()
 This method checks whether there is existing instance of class. If not, it creates one.
 
-### Public Method EncryptData(String data): String
+### Public Method encryptData(String data): String
 This method encrypts the data and returns encrypted values as string
 
-### Public Method DecryptData(String encryptedData): String
+### Public Method decryptData(String encryptedData): String
 This method decrypts the encrypted data and returns as a string
 
 ### Private Method getKeys(): void
