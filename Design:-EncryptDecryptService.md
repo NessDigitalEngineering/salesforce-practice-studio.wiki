@@ -1,5 +1,5 @@
 # Overview
-This page contains design aspects of the Encryption Service
+This page contains design aspects of the Encryption and Decryption Service
 
 # High-Level Design
 ## Encryption
@@ -9,12 +9,12 @@ This page contains design aspects of the Encryption Service
 ![Decryption](https://user-images.githubusercontent.com/102808229/186357667-47abbacb-b2ef-47ed-8fdf-1ffd3d1c80f1.png)
 
 # Low-Level Design
-## Class EncryptionService
+## Class EncryptDecryptService
 This is a singleton class responsible to encrypt and decrypt the voucher codes.
 
 ### Class Variables
 * Class instance variable
-> `private static EncryptionService instance = null;`
+> `private static EncryptDecryptService instance = null;`
 * Private key
 > `private String privateKey`
 * Algorithm
@@ -26,7 +26,7 @@ This is a singleton class responsible to encrypt and decrypt the voucher codes.
 The constructor calls the getKey method to retrieve the private key, algorithm, and IV from MDT. 
 
 ### Public Method getInstance()
-#### public static EncryptionService getInstance()
+#### public static EncryptDecryptService getInstance()
 This method checks whether there is existing instance of class. If not, it creates one.
 
 ### Public Method encryptData(String data): String
