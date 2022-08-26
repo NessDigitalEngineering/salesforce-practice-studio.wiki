@@ -23,7 +23,7 @@ This is a singleton class responsible to encrypt and decrypt the voucher codes.
 > `private String iv`
 
 ### Constructor
-The constructor calls the getKey method to retrieve the private key, algorithm, and IV from MDT. 
+The constructor calls the getConfig method to retrieve the private key, algorithm, and IV from MDT. 
 
 ### Public Method getInstance()
 #### public static EncryptDecryptService getInstance()
@@ -35,5 +35,5 @@ This method encrypts the data and returns encrypted values as string
 ### Public Method decryptData(String encryptedData): String
 This method decrypts the encrypted data and returns as a string
 
-### Private Method getKeys(): void
-This method retrieves private key, algorithm, and IV from MDT and sets it to class variables. 
+### Private Method getConfig(): void
+This method retrieves private key, algorithm, and IV from MDT and sets them to class variables. 
