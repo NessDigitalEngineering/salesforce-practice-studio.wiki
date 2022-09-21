@@ -8,7 +8,7 @@ This class contains business logic specific to Exam Voucher object
 ### Method encryptVoucherCode(List<Exam_Voucher__c> voucherRecords):List<Exam_Voucher__c>
 This method calls EncryptDecryptService and returns List<Exam_Voucher__c> with an encrypted voucher code.
 
-### Method decryptVoucherCode(ist<Exam_Voucher__c> voucherRecords): List<Exam_Voucher__c>
+### Method decryptVoucherCode(List<Exam_Voucher__c> voucherRecords): List<Exam_Voucher__c>
 This method calls EncryptDecryptService and returns List<Exam_Voucher__c> with decrypted voucher code.
 
 ### Method maskVoucherCode(List<Exam_Voucher__c> voucherRecords):List<Exam_Voucher__c>
